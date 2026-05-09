@@ -1,0 +1,716 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Rubber.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/FormedConcrete.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/tables/protos/Desk.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/DesktopComputer.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/Monitor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/Keyboard.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/computers/protos/ComputerMouse.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/telephone/protos/OfficeTelephone.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/chairs/protos/OfficeChair.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/school_furniture/protos/Clock.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Armchair.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/advertising_board/protos/AdvertisingBoard.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/fire_extinguisher/protos/FireExtinguisher.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/paintings/protos/LandscapePainting.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/ElectricalCabinet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/UndergroundContainer.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/gas_canister/protos/GasCanister.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/conveyors/protos/ConveyorBelt.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/cabinet/protos/Cabinet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/PlasticCrate.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPalletStack.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/conveyors/protos/ConveyorPlatform.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/apartment_structure/protos/Window.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/CorrugatedMetal.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/ElectricConduit.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPallet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/MetalStorageBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/forklift/protos/Forklift.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/obstacles/protos/OilBarrel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/DoubleFluorescentLamp.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/humans/pedestrian/protos/Pedestrian.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.04034766625317171 -0.04587793708864816 0.9981318954509032 4.838703305103012
+  position -0.36724655832207154 1.1006376348418163 0.6534094721406696
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 10 10
+  floorAppearance Rubber {
+    type "dotted"
+    textureTransform TextureTransform {
+      scale 6 6
+    }
+  }
+}
+Clock {
+  translation -2.07 1.04 1.77
+  rotation 0 0 1 3.14159
+}
+Solid {
+  translation -3 0 1.25
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 4 0.1 2.5
+      }
+    }
+  ]
+  name "HWallS"
+}
+Solid {
+  translation 3 0 1.25
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 4 0.1 2.5
+      }
+    }
+  ]
+  name "HWallMR"
+}
+Solid {
+  translation -2 1 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 2 0.1 2.5
+      }
+    }
+  ]
+  name "UpVWallO"
+}
+Solid {
+  translation -2 4 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 2 0.1 2.5
+      }
+    }
+  ]
+  name "DownVWallO"
+}
+Solid {
+  translation -1 -0.95 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 2 0.1 2.5
+      }
+    }
+  ]
+  name "DownVWallS"
+}
+Solid {
+  translation 1 -0.95 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 2 0.1 2.5
+      }
+    }
+  ]
+  name "DownVWallMR"
+}
+Solid {
+  translation 1 -4 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 2 0.1 2.5
+      }
+    }
+  ]
+  name "UpVWallMR"
+}
+Solid {
+  translation -1 -4 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 2 0.1 2.5
+      }
+    }
+  ]
+  name "UpVWallS"
+}
+Solid {
+  children [
+    OfficeTelephone {
+      translation -4.15849 3.83374 0.7099686390733446
+      rotation 0 0 1 1.3090000000000002
+    }
+    ComputerMouse {
+      translation -4.0441 3.9434 0.7099968639087553
+      rotation 0 0 -1 1.3089953071795861
+    }
+    Keyboard {
+      translation -3.78223 4.03898 0.71
+      rotation 0 0 1 -1.8325953071795862
+    }
+    Monitor {
+      translation -3.79 3.81 0.71
+      rotation 0 0 1 1.5708
+    }
+    DesktopComputer {
+      translation -3.3 3.72 0.71
+      rotation 0 0 1 1.5708
+    }
+    Desk {
+      translation -3.76 3.85 0
+      rotation 0 0 1 -1.5707953071795862
+    }
+  ]
+  name "DeskAndPc"
+}
+Solid {
+  translation -3.91456 4.50856 0
+  rotation 0 0 1 -1.3089953071795861
+  children [
+    OfficeChair {
+      hidden position_0_0 4.079877773000688e-06
+      hidden rotation_1 0 0 1 4.079871537635201e-06
+      translation 1.182914983743899e-06 2.2042899949781258e-08 -0.00028226555309179835
+      rotation 0.01863113802094565 -0.9998264252839313 -2.2692725059121528e-10 8.317111043080999e-06
+    }
+  ]
+  name "OfficeChair"
+}
+Solid {
+  children [
+    Armchair {
+      translation -2.96 0.59 0
+      rotation 0 0 1 1.5708
+    }
+  ]
+  name "ArmChair1"
+}
+Solid {
+  children [
+    Armchair {
+      translation -4.27 0.59 0
+      rotation 0 0 1 1.5708
+    }
+  ]
+  name "ArmChair2"
+}
+AdvertisingBoard {
+  translation -3.55 -3.16079e-07 1.15
+  rotation 0 0 1 -1.5707953071795862
+  displayWidth 2
+  displayHeight 1
+}
+Solid {
+  children [
+    FireExtinguisher {
+      translation -1.85 3.99 0.6996236667983535
+    }
+  ]
+  name "FireExtinguisherAL"
+}
+Solid {
+  children [
+    FireExtinguisher {
+      translation 1.18 -1 0.6996236667983535
+    }
+  ]
+  name "FireExtinguisherMR"
+}
+Solid {
+  children [
+    FireExtinguisher {
+      translation -1.16 -0.69 0.6996236667983535
+      rotation 0 0 1 3.14159
+    }
+  ]
+  name "FireExtinguisherS"
+}
+LandscapePainting {
+  translation -2.09 4.1 1.65
+  rotation 0 0 1 3.14159
+}
+Solid {
+  children [
+    ElectricalCabinet {
+      translation 1.91 -0.28 0
+      rotation 0 0 1 -1.5707953071795862
+    }
+  ]
+  name "Eletric1"
+}
+Solid {
+  translation 0.6 0.08 0
+  children [
+    ElectricalCabinet {
+      translation 1.91 -0.35 0
+      rotation 0 0 1 -1.5707953071795862
+    }
+  ]
+  name "Eletric2"
+}
+Solid {
+  translation 1.18 0 0
+  children [
+    ElectricalCabinet {
+      translation 1.91 -0.28 0
+      rotation 0 0 1 -1.5707953071795862
+    }
+  ]
+  name "Eletric3"
+}
+Solid {
+  children [
+    UndergroundContainer {
+      translation 4.12 -0.4 0
+      rotation 0 0 1 -1.5707953071795862
+    }
+  ]
+  name "Machine1"
+}
+Solid {
+  translation 2.01 -4.4 0
+  children [
+    GasCanister {
+      translation 0 0 -0.0023521565859583315
+    }
+  ]
+  name "Gas1"
+}
+Solid {
+  translation 1.69 -3.92 0
+  children [
+    GasCanister {
+      translation 0 0 -0.0023521565859583315
+    }
+  ]
+  name "Gas2"
+}
+Solid {
+  translation 1.42 -4.44 0
+  children [
+    GasCanister {
+      translation 0 0 -0.0023521565859583315
+    }
+  ]
+  name "Gas3"
+}
+Solid {
+  children [
+    ConveyorBelt {
+      hidden translation_1 0 0 0.4499843195366725
+      translation 4.12 -1.41 0
+      rotation 0 0 1 1.5708
+    }
+  ]
+  name "conveyorMR"
+}
+Solid {
+  translation 0.28 0 0
+  children [
+    CardboardBox {
+      translation 3.045 -2.46578 0.3
+      rotation 0 0 1 0.523599
+    }
+    CardboardBox {
+      translation 2.94 -3.18 0.3
+      name "cardboard box(1)"
+    }
+  ]
+  name "BoxesMR"
+}
+Solid {
+  translation 0.26 0 0
+  children [
+    Cabinet {
+      hidden position_6_0 6.399798787882462e-06
+      hidden translation_7 -1.2735599587799164e-06 -4.0752679009159465e-12 0
+      hidden rotation_7 0 0 0.9999999999999999 6.399801531773194e-06
+      hidden position_10_0 -5.440791833954961e-06
+      hidden translation_11 -9.203099387089412e-07 2.5036084316809593e-12 0
+      hidden rotation_11 0 0 -1 5.440781060675363e-06
+      translation -1.32 -4.5 0
+      rotation 0 0 1 3.14159
+    }
+  ]
+  name "CabineS"
+}
+Solid {
+  children [
+    WoodenBox {
+      translation -3.06 -0.62 0.3
+    }
+    WoodenBox {
+      translation -2.53485 -1.25238 0.3
+      rotation 0 0 1 0.261799
+      name "wooden box(1)"
+    }
+    WoodenBox {
+      translation -2.32529 -0.511697 0.3
+      rotation 0 0 1 0.261799
+      name "wooden box(2)"
+    }
+    WoodenBox {
+      translation -2.63 -0.88 0.92
+      name "wooden box(3)"
+    }
+  ]
+  name "BoxesS"
+}
+Solid {
+  children [
+    PlasticCrate {
+      translation -1.43348 -3.47486 0
+      rotation 0 0 1 1.8326
+    }
+    PlasticCrate {
+      translation -1.43348 -3.47486 1.2
+      rotation 0 0 1 1.8326
+      name "plastic crate(1)"
+    }
+    PlasticCrate {
+      translation -1.59819 -3.54292 0.61
+      rotation 0 0 -1 -1.5708053071795867
+      name "plastic crate(2)"
+    }
+  ]
+  name "RedBoxesS"
+}
+Solid {
+  children [
+    WoodenPalletStack {
+      translation -3.91259 -3.90072 0
+      rotation 0 0 1 -0.261795307179586
+    }
+    WoodenPalletStack {
+      translation -3.74624 -2.80211 0
+      rotation 0 0 1 0.261803
+      name "wooden pallet stack(1)"
+    }
+  ]
+  name "PaletsS"
+}
+Solid {
+  children [
+    ConveyorPlatform {
+      translation 4.127657682680359 0.4111184508185297 0.5955715347941821
+      rotation 0.00017488979876234756 -0.0002417241987456019 0.9999999554914839 1.5718103568850033
+    }
+    ConveyorPlatform {
+      translation 4.130856471091506 1.2417802868565113 0.5971650259514691
+      rotation 0.0012950120063165923 -0.0008516026462624645 0.9999987988576968 1.571705984988667
+      name "Conveyor platform(1)"
+    }
+    ConveyorPlatform {
+      translation 4.131485934447243 1.947345438727227 0.5908029999310741
+      rotation 0.0002834694182102829 -0.0006597752064124709 0.9999997421708497 1.5718656262537893
+      name "Conveyor platform(2)"
+    }
+  ]
+  name "ConveyorAL"
+}
+Solid {
+  children [
+    Window {
+      translation 4.17 0.040002 0
+      rotation 0 0 1 1.5708
+      glassColor 0.117647 0.117647 0.117647
+      glassTransparency 0
+      wallAppearance CorrugatedMetal {
+      }
+      frameAppearance ElectricConduit {
+      }
+    }
+  ]
+  name "Window"
+}
+Solid {
+  children [
+    MetalStorageBox {
+      translation 4.27087 2.76756 0.15
+      rotation 0 0 1 1.8326
+    }
+    WoodenPallet {
+      translation 4.27 2.69 0
+      rotation 0 0 1 -5.307179586466759e-06
+    }
+  ]
+  name "ConvContainer"
+}
+Solid {
+  children [
+    WoodenPalletStack {
+      translation 2.07 3.39 0.15
+      rotation 0 0 1 -0.785395307179586
+    }
+    Forklift {
+      translation 1.11896 2.40235 0.7234946653514678
+      rotation 0 0 0.9999999999999999 0.7853979999999999
+    }
+  ]
+  name "Forklift"
+}
+Solid {
+  children [
+    OilBarrel {
+      translation -1.64 0.57 0.44
+    }
+    OilBarrel {
+      translation -1.65 0.57 1.31
+      name "oil barrel(1)"
+    }
+  ]
+  name "Barrels"
+}
+DoubleFluorescentLamp {
+  translation -1.06 -1.01 2.31
+  rotation 0.70710578118615 5.085758426212298e-09 -0.707107781185531 3.14159
+}
+DoubleFluorescentLamp {
+  translation -2.06 1.05 2.31
+  rotation 0.70710578118615 5.085758426212298e-09 -0.707107781185531 3.14159
+  name "double fuorescent lamp(1)"
+}
+DoubleFluorescentLamp {
+  translation 2.53 0.0599992 2.31
+  rotation 0.5773489358556708 -0.5773509358554485 -0.5773509358554485 -2.094395307179586
+  name "double fuorescent lamp(2)"
+}
+DoubleFluorescentLamp {
+  translation 2.53 -0.040001 2.31
+  rotation 0.5773489358556708 0.5773509358554485 -0.5773509358554485 2.0944
+  name "double fuorescent lamp(3)"
+}
+Pedestrian {
+  translation 3.35014 1.34489 1.27
+  rotation 0 0 1 -0.261795307179586
+  name "pedestrianAL"
+  shirtColor 0.54902 0.054902 0.0627451
+}
+Pedestrian {
+  translation 2.81861 -1.93934 1.29
+  rotation 0 0 1 -1.3089953071795861
+  name "pedestrianMR"
+  shirtColor 1 0.698039 0.0901961
+}
+Robot {
+  translation 0.49934882416602594 -2.087013495608542 -0.000478727981712182
+  rotation -2.578390234279486e-08 -5.096318291936919e-10 0.9999999999999997 0.040391736752528905
+  children [
+    DEF Robot_Body Pose {
+      translation 0 0 0.05
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.898039 1 0.917647
+            roughness 1
+            metalness 0
+          }
+          geometry Box {
+            size 0.35 0.25 0.08
+          }
+        }
+      ]
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 50.61207332034006
+        axis 0 1 0
+        anchor 0.12 0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "fl_motor"
+        }
+      ]
+      endPoint Solid {
+        translation -0.00645208331860847 5.551115123125783e-17 0.043141754984671626
+        rotation 0 1 0 0.3465908629033669
+        children [
+          DEF fl_wheel Pose {
+            translation 0.12 0.13 0.04
+            rotation -1 0 0 -1.5708053071795867
+            children [
+              Shape {
+                appearance PBRAppearance {
+                  baseColor 1 0.913725 0.258824
+                  roughness 1
+                  metalness 0
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "fl_wheel"
+        boundingObject USE fl_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 53.80550637140611
+        axis 0 1 0
+        anchor 0.12 -0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "fr_motor"
+        }
+      ]
+      endPoint Solid {
+        translation 0.24611940912179062 0 0.030310075192737207
+        rotation 0 0.9999999999999999 0 3.540023913969419
+        children [
+          DEF fr_wheel Pose {
+            translation 0.12 -0.13 0.04
+            rotation -1 0 0 -1.5708053071795867
+            children [
+              Shape {
+                appearance PBRAppearance {
+                  baseColor 1 0.913725 0.258824
+                  roughness 1
+                  metalness 0
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "fr_wheel"
+        boundingObject USE fr_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 50.61209684138525
+        axis 0 1 0
+        anchor -0.12 0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "bl_motor"
+        }
+      ]
+      endPoint Solid {
+        translation -0.020725230052366594 -5.551115123125783e-17 -0.03838698904693608
+        rotation 0 1 0 0.34661438394856026
+        children [
+          DEF bl_wheel Pose {
+            translation -0.12 0.13 0.04
+            rotation -1 0 0 -1.5708053071795867
+            children [
+              Shape {
+                appearance PBRAppearance {
+                  baseColor 1 0.913725 0.258824
+                  roughness 1
+                  metalness 0
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "bl_wheel"
+        boundingObject USE bl_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 53.805531179519896
+        axis 0 1 0
+        anchor -0.12 -0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "br_motor"
+        }
+      ]
+      endPoint Solid {
+        translation -0.21507950280201937 1.3877787807814457e-16 0.1234259440876804
+        rotation 0 1 0 3.5400487220832044
+        children [
+          DEF br_wheel Pose {
+            translation -0.12 -0.13 0.04
+            rotation -1 0 0 -1.5708053071795867
+            children [
+              Shape {
+                appearance PBRAppearance {
+                  baseColor 1 0.913725 0.258824
+                  roughness 1
+                  metalness 0
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "br_wheel"
+        boundingObject USE br_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+  ]
+  boundingObject USE Robot_Body
+  physics Physics {
+    mass 2
+  }
+  controller "four_wheel_controller"
+}
