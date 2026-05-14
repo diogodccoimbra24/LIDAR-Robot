@@ -14,6 +14,14 @@ if __name__ == "__main__":
     keyboard = Keyboard()
     keyboard.enable(timestep)
 
+    #Creates LIDAR (Testing)
+    lidar = robot.getDevice("lidar")
+    lidar.enable(timestep)
+
+    #Creates Camera (Testing)
+    camera = robot.getDevice("camera")
+    camera.enable(timestep)
+
     #Front left motor
     fl = robot.getDevice("fl_motor")
     #Front right motor
@@ -72,5 +80,18 @@ if __name__ == "__main__":
             fr.setVelocity(-5.0)
             bl.setVelocity(-5.0)
             br.setVelocity(-5.0)
+
+        #Testing the LIDAR and the Camera
+        ranges = lidar.getRangeImage()
+
+        front = ranges[0]
+        left = ranges[90]
+        back = ranges[180]
+        right = ranges[270]
+
+        print("Front:", front, " Left:", left, " Back:", back, " Right:", right)
+
+        image = camera.getImage()
+        print("Camera image:", image is not None)
 
 
