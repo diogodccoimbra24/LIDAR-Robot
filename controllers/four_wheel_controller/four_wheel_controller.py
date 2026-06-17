@@ -2,7 +2,7 @@
 
 from controller import Robot, Keyboard
 
-if __name__ == "__main__":
+if __name__ == '__main__':
 
     #Create the Robot instance.
     robot = Robot()
@@ -10,24 +10,21 @@ if __name__ == "__main__":
     #Get the time step of the current world.
     timestep = int(robot.getBasicTimeStep())
 
-    #Creates the Keyboard instance
-    keyboard = Keyboard()
-    keyboard.enable(timestep)
 
     #Creates LIDAR (Testing)
-    lidar = robot.getDevice("lidar")
+    lidar = robot.getDevice('lidar')
     lidar.enable(timestep)
     lidar.enablePointCloud()
 
 
     #Front left motor
-    fl = robot.getDevice("fl_motor")
+    fl = robot.getDevice('fl_motor')
     #Front right motor
-    fr = robot.getDevice("fr_motor")
+    fr = robot.getDevice('fr_motor')
     #Back left motor
-    bl = robot.getDevice("bl_motor")
+    bl = robot.getDevice('bl_motor')
     #Back right motor
-    br = robot.getDevice("br_motor")
+    br = robot.getDevice('br_motor')
 
     #Initial values of the motors
     fl.setPosition(float('inf'))
@@ -42,6 +39,7 @@ if __name__ == "__main__":
     br.setPosition(float('inf'))
     br.setVelocity(0.0)
 
+
     #Makes the robot stop
     def stop_robot():
         fl.setVelocity(0)
@@ -51,31 +49,31 @@ if __name__ == "__main__":
 
     #Makes the robot move forward
     def move_forward():
-        fl.setVelocity(5.0)
-        fr.setVelocity(5.0)
-        bl.setVelocity(5.0)
-        br.setVelocity(5.0)
+        fl.setVelocity(6.0)
+        fr.setVelocity(6.0)
+        bl.setVelocity(6.0)
+        br.setVelocity(6.0)
 
     #Makes the robot go to the left
     def move_left():
-        fl.setVelocity(-5.0)
-        fr.setVelocity(5.0)
-        bl.setVelocity(-5.0)
-        br.setVelocity(5.0)
+        fl.setVelocity(1.0)
+        fr.setVelocity(6.0)
+        bl.setVelocity(1.0)
+        br.setVelocity(6.0)
 
     #Makes the robot go to the right
     def move_right():
-        fl.setVelocity(5.0)
-        fr.setVelocity(-5.0)
-        bl.setVelocity(5.0)
-        br.setVelocity(-5.0)
+        fl.setVelocity(6.0)
+        fr.setVelocity(1.0)
+        bl.setVelocity(6.0)
+        br.setVelocity(1.0)
 
     #Makes the robot go back
     def backward_movement():
-        fl.setVelocity(-5.0)
-        fr.setVelocity(-5.0)
-        bl.setVelocity(-5.0)
-        br.setVelocity(-5.0)
+        fl.setVelocity(-6.0)
+        fr.setVelocity(-6.0)
+        bl.setVelocity(-6.0)
+        br.setVelocity(-6.0)
 
     #Range that the radar can read
     def read_lidar():
@@ -94,8 +92,23 @@ if __name__ == "__main__":
 
 
     #Distance before collision
-    SAFE_DISTANCE = 0.35
+    SAFE_DISTANCE = 0.50
 
+    #Returns true when the front, and the corners (front_left and front_right) are clear to avoid collisions
+    def is_front_clear(front, front_left, front_right):
+
+        if front > SAFE_DISTANCE and  front_left > SAFE_DISTANCE and front_right > SAFE_DISTANCE:
+            return True
+        else:
+            return False
+
+
+    #Keeps track of which way the robot is currently turning (short-term memory)
+    actual_state = None
+    #Counts how many consecutive steps the robot has spent turning in the same state without the front becoming clear again.
+    stuck_counter = 0
+    #How many steps the robot is allowed to keep turning in the same state before it's considered "stuck" and triggers a backward movement.
+    STUCK_LIMIT = 70
 
     while robot.step(timestep) != -1:
 
@@ -103,36 +116,29 @@ if __name__ == "__main__":
         front, front_left, front_right, left, back, right = read_lidar()
         print(' Front:', front,' Front Left:', front_left, ' Front Right:', front_right, ' Left:', left, ' Back:', back, ' Right:', right)
 
-        key = keyboard.getKey()
+        #If it's clear it will go in front without adding any value to the stuck counter
+        if is_front_clear(front, front_left, front_right):
+            actual_state = None
+            stuck_counter = 0
+            move_forward()
 
-        #Stopped
-        stop_robot()
-
-        #Forward movement
-        if key == ord('W'):
-            #Makes the robot stop when the value is below the safe distance, avoiding collisions
-            if front > SAFE_DISTANCE:
-                move_forward()
+        #If its blocked it will choose between left or right. if the chosen side is clear it will move on, if it's again blocked it will add a vlue to the counter
+        else:
+            if actual_state is None:
+                actual_state = 'left' if left > right else 'right'
+                stuck_counter = 0
             else:
-                stop_robot()
-        #Left movement
-        elif key == ord('A'):
-            if left > SAFE_DISTANCE:
+                stuck_counter += 1
+
+            #Been turning too long without success: back away to create space before trying again
+            if stuck_counter > STUCK_LIMIT:
+                backward_movement()
+                if stuck_counter > STUCK_LIMIT + 30:
+                    actual_state = None
+                    stuck_counter = 0
+            elif actual_state == 'left':
                 move_left()
             else:
-                stop_robot()
-        #Right movement
-        elif key == ord('D'):
-            if right > SAFE_DISTANCE:
                 move_right()
-            else:
-                stop_robot()
-        #Backward movement
-        elif key == ord('S'):
-            if back > SAFE_DISTANCE:
-                backward_movement()
-            else:
-                stop_robot()
-
 
 
