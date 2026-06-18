@@ -56,31 +56,31 @@ if __name__ == '__main__':
 
     #Makes the robot move forward
     def move_forward():
-        fl.setVelocity(6.0)
-        fr.setVelocity(6.0)
-        bl.setVelocity(6.0)
-        br.setVelocity(6.0)
+        fl.setVelocity(10.0)
+        fr.setVelocity(10.0)
+        bl.setVelocity(10.0)
+        br.setVelocity(10.0)
 
     #Makes the robot go to the left
     def move_left():
-        fl.setVelocity(1.0)
-        fr.setVelocity(6.0)
-        bl.setVelocity(1.0)
-        br.setVelocity(6.0)
+        fl.setVelocity(2.0)
+        fr.setVelocity(10.0)
+        bl.setVelocity(2.0)
+        br.setVelocity(10.0)
 
     #Makes the robot go to the right
     def move_right():
-        fl.setVelocity(6.0)
-        fr.setVelocity(1.0)
-        bl.setVelocity(6.0)
-        br.setVelocity(1.0)
+        fl.setVelocity(10.0)
+        fr.setVelocity(2.0)
+        bl.setVelocity(10.0)
+        br.setVelocity(2.0)
 
     #Makes the robot go back
     def backward_movement():
-        fl.setVelocity(-6.0)
-        fr.setVelocity(-6.0)
-        bl.setVelocity(-6.0)
-        br.setVelocity(-6.0)
+        fl.setVelocity(-10.0)
+        fr.setVelocity(-10.0)
+        bl.setVelocity(-10.0)
+        br.setVelocity(-10.0)
 
     #Range that the radar can read
     def read_lidar():
@@ -113,7 +113,7 @@ if __name__ == '__main__':
         img = array_1d.reshape((height, width, 4))
         gray = cv2.cvtColor(img, cv2.COLOR_BGRA2GRAY)
 
-        return gray
+        return gray,img
 
 
     #Distance before collision
@@ -130,10 +130,27 @@ if __name__ == '__main__':
 
     #Keeps track of which way the robot is currently turning (short-term memory)
     actual_state = None
+
     #Counts how many consecutive steps the robot has spent turning in the same state without the front becoming clear again.
     stuck_counter = 0
+
     #How many steps the robot is allowed to keep turning in the same state before it's considered "stuck" and triggers a backward movement.
     STUCK_LIMIT = 70
+
+    #Established treshold based on the distance of the robot against the markers, it only starts to detect, when it surpasses this value
+    MARKER_MIN_AREA = 1000
+
+    #Confirmed division where the robot is currently located
+    current_room = None
+
+    #Candidate room where we are counting the frames, to really confirm
+    candidate_room = None
+
+    #Counter that records the amount of frames recorded by the robot, in a specific marker
+    frame_counter = 0
+
+    #Number of frames needed to confirm the exacto division where the robot is located
+    ROOM_CONFIRM_FRAMES = 5
 
     #Setting up the aruco detector
     aruco_dict = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
@@ -144,21 +161,58 @@ if __name__ == '__main__':
 
         #Testing the LIDAR
         front, front_left, front_right, left, back, right = read_lidar()
-        print(' Front:', front,' Front Left:', front_left, ' Front Right:', front_right, ' Left:', left, ' Back:', back, ' Right:', right)
+        print(f' Front: {front}  Front Left: {front_left}  Front Right: {front_right}  Left: {left}  Back: {back}  Right: {right} ')
 
         #Testing camera
         width, height, image = read_camera()
-        print(f'Width: {width} Height: {height}')
 
-        #Opens the camera in webots
-        gray = process_camera_image(image, height, width)
-        cv2.imshow("Camera", gray)
-        cv2.waitKey(1)
+        gray, color_img = process_camera_image(image, height, width)
 
+        #Converting BGRA TO BGR
+        color_img = cv2.cvtColor(color_img, cv2.COLOR_BGRA2BGR)
+
+        #To detect the aruco markers
         corners, ids, rejected = detector.detectMarkers(gray)
 
+        #To avoid problems when the robot is seeing the same markers, that way it will count the onw with the biggest area to the counter
+        best_id = None
+        best_area = 0
+
+        #Only starts to detect when the camera points to a marker
         if ids is not None:
-            print("Marcadores detetados:", ids.flatten())
+            #Used to draw the detection around the markers
+            draw = cv2.aruco.drawDetectedMarkers(color_img, corners, ids)
+
+            for marker_id, corner in zip(ids, corners):
+                pts = corner[0]
+                area = cv2.contourArea(pts)
+
+                #Only counts the marker if it's above the established treshold
+                if area > MARKER_MIN_AREA and area > best_area:
+                    #Converting the area to best area, that way will use that one as reference for the counter
+                    best_area = area
+                    best_id = int(marker_id[0])
+
+            #Condition that only takes place when the robot detects the best aruco
+            if best_id is not None:
+                #If the best marker equals to the division that the robot is located, the counter will keep increasing
+                if best_id == candidate_room:
+                    frame_counter += 1
+                #If not it will change the candidate room will be the one that's associated with the new best marker, and the counter returns to 1
+                else:
+                    candidate_room = best_id
+                    frame_counter = 1
+
+            #If the counter reaches the maximum of frames, meaning 5, the robot can confirm his exact division
+            if frame_counter >= ROOM_CONFIRM_FRAMES:
+                current_room = candidate_room
+                print(f'Divisão atual confirmada: {current_room}')
+
+
+        # Opens the camera in webots
+        cv2.imshow('Camera', color_img)
+        cv2.waitKey(1)
+
 
         #If it's clear it will go in front without adding any value to the stuck counter
         if is_front_clear(front, front_left, front_right):
