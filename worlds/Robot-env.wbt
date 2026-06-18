@@ -42,12 +42,13 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/SolarCell.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/ReflectiveSurface.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/GlossyPaint.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/geometries/protos/Rectangle.proto"
 
 WorldInfo {
 }
 Viewpoint {
-  orientation -0.288053188358171 -0.5279013475697816 0.7989652857982633 5.0848062341975915
-  position -1.1369829983835327 2.7176418806847247 2.5361230538337476
+  orientation 0.407700039043447 0.3537765161383779 -0.8417973953351032 1.8798315111483923
+  position -3.2446448092203903 5.003184203363131 4.420661828777482
 }
 TexturedBackground {
 }
@@ -61,6 +62,7 @@ RectangleArena {
       scale 6 6
     }
   }
+  wallHeight 2.5
 }
 Clock {
   translation -2.07 1.04 1.77
@@ -78,6 +80,9 @@ Solid {
     }
   ]
   name "HWallS"
+  boundingObject Box {
+    size 4 0.1 2.5
+  }
 }
 Solid {
   translation 3 0 1.25
@@ -91,6 +96,9 @@ Solid {
     }
   ]
   name "HWallMR"
+  boundingObject Box {
+    size 4 0.1 2.5
+  }
 }
 Solid {
   translation -2 1 1.25
@@ -105,6 +113,9 @@ Solid {
     }
   ]
   name "UpVWallO"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
 }
 Solid {
   translation -2 4 1.25
@@ -119,6 +130,9 @@ Solid {
     }
   ]
   name "DownVWallO"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
 }
 Solid {
   translation -1 -0.95 1.25
@@ -133,6 +147,9 @@ Solid {
     }
   ]
   name "DownVWallS"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
 }
 Solid {
   translation 1 -0.95 1.25
@@ -147,6 +164,9 @@ Solid {
     }
   ]
   name "DownVWallMR"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
 }
 Solid {
   translation 1 -4 1.25
@@ -161,6 +181,9 @@ Solid {
     }
   ]
   name "UpVWallMR"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
 }
 Solid {
   translation -1 -4 1.25
@@ -175,15 +198,18 @@ Solid {
     }
   ]
   name "UpVWallS"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
 }
 Solid {
   children [
     OfficeTelephone {
-      translation -4.15849 3.83374 0.7099002672488177
+      translation -4.15849 3.83374 0.7097873502593883
       rotation 0 0 1 1.3090000000000002
     }
     ComputerMouse {
-      translation -4.0441 3.9434 0.7099900266761521
+      translation -4.0441 3.9434 0.7099787348932128
       rotation 0 0 -1 1.3089953071795861
     }
     Keyboard {
@@ -210,10 +236,8 @@ Solid {
   rotation 0 0 1 -1.3089953071795861
   children [
     OfficeChair {
-      hidden position_0_0 4.1939588459806495e-06
-      hidden rotation_1 0 0 1 4.1939820485724216e-06
-      translation 3.7620036419383496e-06 7.011107694410157e-08 -0.0008976013115091497
-      rotation 0.018633520018642772 -0.9998263808940605 -4.2773529220137916e-09 2.6449004390158718e-05
+      translation -3.0496560041726184e-05 3.114332614018167e-07 -0.0019012286362956876
+      rotation 0.017663032332647707 -0.9998246755888263 0.006215735878750714 5.690838042926241e-05
     }
   ]
   name "OfficeChair"
@@ -245,7 +269,7 @@ AdvertisingBoard {
 Solid {
   children [
     FireExtinguisher {
-      translation -1.85 3.99 0.6988032787477512
+      translation -1.85 3.99 0.6974483975959285
     }
   ]
   name "FireExtinguisherAL"
@@ -253,7 +277,7 @@ Solid {
 Solid {
   children [
     FireExtinguisher {
-      translation 1.18 -1 0.6988032787477512
+      translation 1.18 -1 0.6974483975959285
     }
   ]
   name "FireExtinguisherMR"
@@ -261,7 +285,7 @@ Solid {
 Solid {
   children [
     FireExtinguisher {
-      translation -1.16 -0.69 0.6988032787477512
+      translation -1.16 -0.69 0.6974483975959285
       rotation 0 0 1 3.14159
     }
   ]
@@ -313,7 +337,7 @@ Solid {
   translation 2.01 -4.4 0
   children [
     GasCanister {
-      translation 0 0 -0.007476878534053544
+      translation 0 0 -0.015940595849080363
     }
   ]
   name "Gas1"
@@ -322,7 +346,7 @@ Solid {
   translation 1.69 -3.92 0
   children [
     GasCanister {
-      translation 0 0 -0.007476878534053544
+      translation 0 0 -0.015940595849080363
     }
   ]
   name "Gas2"
@@ -331,7 +355,7 @@ Solid {
   translation 1.42 -4.44 0
   children [
     GasCanister {
-      translation 0 0 -0.007476878534053544
+      translation 0 0 -0.015940595849080363
     }
   ]
   name "Gas3"
@@ -339,7 +363,6 @@ Solid {
 Solid {
   children [
     ConveyorBelt {
-      hidden translation_1 0 0 0.4499843195366725
       translation 4.12 -1.41 0
       rotation 0 0 1 1.5708
     }
@@ -364,12 +387,6 @@ Solid {
   translation 0.26 0 0
   children [
     Cabinet {
-      hidden position_6_0 6.3997987878738424e-06
-      hidden translation_7 -1.2735599587782011e-06 -4.0752679009159465e-12 0
-      hidden rotation_7 0 0 1 6.399801531773194e-06
-      hidden position_10_0 -5.440791833954961e-06
-      hidden translation_11 -9.203099387089411e-07 2.5036084316809593e-12 0
-      hidden rotation_11 0 0 -1 5.440781060675363e-06
       translation -1.32 -4.5 0
       rotation 0 0 1 3.14159
     }
@@ -434,17 +451,17 @@ Solid {
 Solid {
   children [
     ConveyorPlatform {
-      translation 4.125126459865546 0.412117930613281 0.5962772155954227
-      rotation 0.0004939749809001189 -0.0006579178993383762 0.9999996615663207 1.5728944752063552
+      translation 4.121930005455614 0.4120323108941597 0.5957447907867921
+      rotation 0.0007777910593018981 -0.0009228534720312595 0.9999992716910034 1.5743282159164553
     }
     ConveyorPlatform {
-      translation 4.131258730065982 1.243372868283224 0.6002113829035958
-      rotation 0.0032344214488945833 -0.0021236503937869778 0.9999925142854301 1.5725658865631242
+      translation 4.12653379713851 1.24316592767073 0.6010169602397739
+      rotation 0.004889713941514325 -0.0022763077471538076 0.9999854544545187 1.5759957907013336
       name "Conveyor platform(1)"
     }
     ConveyorPlatform {
-      translation 4.133614466510758 1.9451697132486232 0.5838699028943034
-      rotation 0.00082753205981015 -0.0017739794360647032 0.9999980840919899 1.5735087739667943
+      translation 4.141523076202828 1.9456078946481732 0.5783457520674089
+      rotation 0.000758965203385614 -0.00309655850204205 0.9999949176357166 1.5767807745626636
       name "Conveyor platform(2)"
     }
   ]
@@ -479,14 +496,15 @@ Solid {
   name "ConvContainer"
 }
 Solid {
+  translation 0 0 0.21
   children [
     WoodenPalletStack {
       translation 2.07 3.39 0.15
       rotation 0 0 1 -0.785395307179586
     }
     Forklift {
-      translation 1.11896 2.40235 0.7324123326757339
-      rotation 0 0 0.9999999999999999 0.7853979999999999
+      translation 1.1189633435844166 2.402398089760264 0.5028053647784403
+      rotation 5.9530522631418314e-05 -5.166995602039279e-05 0.9999999968931663 0.7854420421620849
     }
   ]
   name "Forklift"
@@ -535,11 +553,12 @@ Pedestrian {
   shirtColor 1 0.698039 0.0901961
 }
 Robot {
-  translation 0.505681765054512 -1.5231292585638512 -0.000478728000530719
-  rotation 4.35588035298591e-08 2.210601506688763e-08 0.9999999999999988 0.9390899901042455
+  translation -3.732983086795558 2.88589915260054 -0.0004787280010467576
+  rotation 5.2926339507840694e-08 -4.1124417569049494e-08 -0.9999999999999978 1.3221264784605318
   children [
     Solid {
-      translation 0.08 0 0.135
+      translation 0.165 0 0.11
+      rotation 0 1 0 -0.261795307179586
       children [
         Camera {
           fieldOfView 1.047
@@ -575,7 +594,7 @@ Robot {
     }
     HingeJoint {
       jointParameters HingeJointParameters {
-        position 17.565118869249325
+        position 1166.484378181403
         axis 0 1 0
         anchor 0.12 0.13 0.04
       }
@@ -585,8 +604,8 @@ Robot {
         }
       ]
       endPoint Solid {
-        translation 0.1244757476698593 3.0531133177191805e-16 -0.08641189691953732
-        rotation 0 1 0 4.9987482548901525
+        translation 0.22207748939473623 1.6930901125533637e-15 -0.03470064363087847
+        rotation 0 -1 0 2.188088954000168
         children [
           DEF fl_wheel Pose {
             translation 0.12 0.13 0.04
@@ -610,13 +629,11 @@ Robot {
         physics Physics {
           mass 0.1
         }
-        linearVelocity 1.1641098569855715e-11 -5.067543259868878e-11 5.939568766686829e-12
-        angularVelocity 4.1884120904012446e-11 -3.258432787669908e-11 5.423360187265839e-15
       }
     }
     HingeJoint {
       jointParameters HingeJointParameters {
-        position 90.04556799254779
+        position 1492.4885916311653
         axis 0 1 0
         anchor 0.12 -0.13 0.04
       }
@@ -626,8 +643,8 @@ Robot {
         }
       ]
       endPoint Solid {
-        translation 0.1436935277191746 -2.7755575615628914e-17 0.1642522303390195
-        rotation 0 1 0 2.0809736920335773
+        translation 0.24598291502531217 1.8318679906315083e-15 0.051327185075079496
+        rotation 0 -1 0 2.909511477576318
         children [
           DEF fr_wheel Pose {
             translation 0.12 -0.13 0.04
@@ -651,13 +668,11 @@ Robot {
         physics Physics {
           mass 0.1
         }
-        linearVelocity -5.0973559124049826e-11 -4.459520540568868e-12 5.940705779955098e-12
-        angularVelocity 4.3707275379164226e-11 -3.006361528064125e-11 6.483817280330054e-15
       }
     }
     HingeJoint {
       jointParameters HingeJointParameters {
-        position 90.04569342478256
+        position 1492.4891595610625
         axis 0 1 0
         anchor -0.12 -0.13 0.04
       }
@@ -667,8 +682,8 @@ Robot {
         }
       ]
       endPoint Solid {
-        translation -0.2135168446718075 3.0531133177191805e-16 -0.04517393828295698
-        rotation 0 1 0 2.081099124268345
+        translation -0.22754484247649615 -1.5265566588595902e-15 0.10658908962214111
+        rotation 0 -1 0 2.9089435476791023
         children [
           DEF br_wheel Pose {
             translation -0.12 -0.13 0.04
@@ -692,13 +707,11 @@ Robot {
         physics Physics {
           mass 0.1
         }
-        linearVelocity -1.4220482002951577e-11 4.809599693888362e-11 -5.940137418363921e-12
-        angularVelocity 3.9593198144425354e-11 -2.7021226732131822e-11 5.758500170852392e-15
       }
     }
     HingeJoint {
       jointParameters HingeJointParameters {
-        position 8.944153926202576
+        position 1157.8638746152228
         axis 0 1 0
         anchor -0.12 0.13 0.04
       }
@@ -708,8 +721,8 @@ Robot {
         }
       ]
       endPoint Solid {
-        translation -0.2448980941142638 5.551115123125783e-16 0.019988351226737373
-        rotation 0 -1 0 3.622216688156597
+        translation -0.18161008590214103 4.996003610813204e-16 -0.07047260889075949
+        rotation 0 0.9999999999999999 0 1.7577780941789005
         children [
           DEF br_wheel Pose {
             translation -0.12 0.13 0.04
@@ -733,8 +746,6 @@ Robot {
         physics Physics {
           mass 0.1
         }
-        linearVelocity 4.878198123460969e-11 5.198229758853874e-13 -5.939710906364303e-12
-        angularVelocity 3.78086428154753e-11 -2.962295860450262e-11 6.452257183225693e-15
       }
     }
     Pose {
@@ -870,6 +881,565 @@ Robot {
     mass 2
   }
   controller "<extern>"
-  linearVelocity -1.6202414581170927e-12 -2.214580134633884e-12 0
-  angularVelocity 4.075168149491163e-11 -2.981587402725297e-11 4.3886824215196046e-15
+}
+Solid {
+  translation -1.94 3.45 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1"
+}
+Solid {
+  translation -1.94 4.49 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(2)"
+}
+Solid {
+  translation -0.29 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(3)"
+}
+Solid {
+  translation 1.01 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(4)"
+}
+Solid {
+  translation 2.49 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(5)"
+}
+Solid {
+  translation 3.85 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(6)"
+}
+Solid {
+  translation 4.99 4.56 0.5
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(1)"
+}
+Solid {
+  translation 4.99 3.57 0.5
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(7)"
+}
+Solid {
+  translation 2.49 0.0600001 0.5
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(8)"
+}
+Solid {
+  translation -2.06 1.6 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2"
+}
+Solid {
+  translation -2.06 3.31 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(1)"
+}
+Solid {
+  translation -2.06 4.63 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(2)"
+}
+Solid {
+  translation -2.76 4.98 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(3)"
+}
+Solid {
+  translation -4.59 4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(4)"
+}
+Solid {
+  translation -4.98 3.55 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(5)"
+}
+Solid {
+  translation -4.98 1.49 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(6)"
+}
+Solid {
+  translation 1.1 -0.59 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3"
+}
+Solid {
+  translation 1.1 -1.43 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(1)"
+}
+Solid {
+  translation 1.1 -3.56 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(2)"
+}
+Solid {
+  translation 2.53 -4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(3)"
+}
+Solid {
+  translation 4.39 -4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(4)"
+}
+Solid {
+  translation 4.99 -4.17 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(5)"
+}
+Solid {
+  translation 4.99 -1.33 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(7)"
+}
+Solid {
+  translation -1.08 -0.95 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4"
+}
+Solid {
+  translation -1.60011 -0.0597646 0.5
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(1)"
+}
+Solid {
+  translation -4.26011 -0.0597891 0.5
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(2)"
+}
+Solid {
+  translation -4.99011 -2.22979 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(4)"
+}
+Solid {
+  translation -2.27011 -4.98979 0.5
+  rotation 0 0 -1 1.57079
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(5)"
+}
+Solid {
+  translation -3.74011 -4.98979 0.5
+  rotation 0 0 -1 1.57079
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(6)"
+}
+Solid {
+  translation 1.43254e-06 -4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_5.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Corridor - 5"
 }

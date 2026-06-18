@@ -1,6 +1,8 @@
 
 
 from controller import Robot, Keyboard
+import numpy as np
+import cv2
 
 if __name__ == '__main__':
 
@@ -15,6 +17,11 @@ if __name__ == '__main__':
     lidar = robot.getDevice('lidar')
     lidar.enable(timestep)
     lidar.enablePointCloud()
+
+
+    #Creating camera device
+    camera = robot.getDevice('camera')
+    camera.enable(timestep)
 
 
     #Front left motor
@@ -90,6 +97,24 @@ if __name__ == '__main__':
 
         return front, front_left, front_right, left, back, right
 
+    #Camera specs
+    def read_camera():
+
+        width = camera.getWidth()
+        height = camera.getHeight()
+        image = camera.getImage()
+
+        return width, height, image
+
+
+    def process_camera_image(image, height, width):
+
+        array_1d = np.frombuffer(image, dtype=np.uint8)
+        img = array_1d.reshape((height, width, 4))
+        gray = cv2.cvtColor(img, cv2.COLOR_BGRA2GRAY)
+
+        return gray
+
 
     #Distance before collision
     SAFE_DISTANCE = 0.50
@@ -110,11 +135,30 @@ if __name__ == '__main__':
     #How many steps the robot is allowed to keep turning in the same state before it's considered "stuck" and triggers a backward movement.
     STUCK_LIMIT = 70
 
+    #Setting up the aruco detector
+    aruco_dict = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
+    aruco_params = cv2.aruco.DetectorParameters()
+    detector = cv2.aruco.ArucoDetector(aruco_dict, aruco_params)
+
     while robot.step(timestep) != -1:
 
         #Testing the LIDAR
         front, front_left, front_right, left, back, right = read_lidar()
         print(' Front:', front,' Front Left:', front_left, ' Front Right:', front_right, ' Left:', left, ' Back:', back, ' Right:', right)
+
+        #Testing camera
+        width, height, image = read_camera()
+        print(f'Width: {width} Height: {height}')
+
+        #Opens the camera in webots
+        gray = process_camera_image(image, height, width)
+        cv2.imshow("Camera", gray)
+        cv2.waitKey(1)
+
+        corners, ids, rejected = detector.detectMarkers(gray)
+
+        if ids is not None:
+            print("Marcadores detetados:", ids.flatten())
 
         #If it's clear it will go in front without adding any value to the stuck counter
         if is_front_clear(front, front_left, front_right):
