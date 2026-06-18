@@ -106,7 +106,7 @@ if __name__ == '__main__':
 
         return width, height, image
 
-
+    #Turning the camera image to from BGRA to gray scale, and returning img to use in the drawings of the detection
     def process_camera_image(image, height, width):
 
         array_1d = np.frombuffer(image, dtype=np.uint8)
@@ -159,13 +159,13 @@ if __name__ == '__main__':
 
     while robot.step(timestep) != -1:
 
-        #Testing the LIDAR
+        #Unpacks the distances for each direction
         front, front_left, front_right, left, back, right = read_lidar()
-        print(f' Front: {front}  Front Left: {front_left}  Front Right: {front_right}  Left: {left}  Back: {back}  Right: {right} ')
 
-        #Testing camera
+        #Gets the raw camera frame and it's directions
         width, height, image = read_camera()
 
+        #Converts bytes into two images
         gray, color_img = process_camera_image(image, height, width)
 
         #Converting BGRA TO BGR
@@ -183,21 +183,25 @@ if __name__ == '__main__':
             #Used to draw the detection around the markers
             draw = cv2.aruco.drawDetectedMarkers(color_img, corners, ids)
 
+            #Goes through each detected marker paired with its corners
             for marker_id, corner in zip(ids, corners):
                 pts = corner[0]
                 area = cv2.contourArea(pts)
 
                 #Only counts the marker if it's above the established treshold
                 if area > MARKER_MIN_AREA and area > best_area:
+
                     #Converting the area to best area, that way will use that one as reference for the counter
                     best_area = area
                     best_id = int(marker_id[0])
 
             #Condition that only takes place when the robot detects the best aruco
             if best_id is not None:
+
                 #If the best marker equals to the division that the robot is located, the counter will keep increasing
                 if best_id == candidate_room:
                     frame_counter += 1
+
                 #If not it will change the candidate room will be the one that's associated with the new best marker, and the counter returns to 1
                 else:
                     candidate_room = best_id
@@ -209,7 +213,7 @@ if __name__ == '__main__':
                 print(f'Divisão atual confirmada: {current_room}')
 
 
-        # Opens the camera in webots
+        #Opens the camera in webots
         cv2.imshow('Camera', color_img)
         cv2.waitKey(1)
 
