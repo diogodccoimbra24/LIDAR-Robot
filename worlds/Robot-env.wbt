@@ -16,7 +16,6 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/living_room_furniture/protos/Armchair.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/advertising_board/protos/AdvertisingBoard.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/fire_extinguisher/protos/FireExtinguisher.proto"
-EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/paintings/protos/LandscapePainting.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/ElectricalCabinet.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/street_furniture/protos/UndergroundContainer.proto"
 EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/gas_canister/protos/GasCanister.proto"
@@ -47,8 +46,8 @@ EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/project
 WorldInfo {
 }
 Viewpoint {
-  orientation -0.5241623463098843 -0.5114362920698944 0.6809454852370448 4.314479433509853
-  position -0.37724942993406185 3.194996383144689 18.748701467052207
+  orientation 0.5467516286623457 0.5459920300989883 -0.6347876492367014 2.0116318266238493
+  position 0.10276891025512125 3.0026272332919253 21.41196810019499
 }
 TexturedBackground {
 }
@@ -65,7 +64,7 @@ RectangleArena {
   wallHeight 2.5
 }
 Clock {
-  translation -2.07 1.04 1.77
+  translation -2.07 0.9 1.77
   rotation 0 0 1 3.14159
 }
 Solid {
@@ -101,14 +100,14 @@ Solid {
   }
 }
 Solid {
-  translation -2 1 1.25
+  translation -1.9998 0.8 1.25
   rotation 0 0 -1 1.57
   children [
     Shape {
       appearance FormedConcrete {
       }
       geometry Box {
-        size 2 0.1 2.5
+        size 1.5 0.1 2.5
       }
     }
   ]
@@ -118,14 +117,14 @@ Solid {
   }
 }
 Solid {
-  translation -2 4 1.25
+  translation -2.00024 4.25 1.25
   rotation 0 0 -1 1.57
   children [
     Shape {
       appearance FormedConcrete {
       }
       geometry Box {
-        size 2 0.1 2.5
+        size 1.5 0.1 2.5
       }
     }
   ]
@@ -135,14 +134,14 @@ Solid {
   }
 }
 Solid {
-  translation -1 -0.95 1.25
+  translation -1.00024 -0.7 1.25
   rotation 0 0 -1 1.57
   children [
     Shape {
       appearance FormedConcrete {
       }
       geometry Box {
-        size 2 0.1 2.5
+        size 1.5 0.1 2.5
       }
     }
   ]
@@ -152,14 +151,14 @@ Solid {
   }
 }
 Solid {
-  translation 1 -0.95 1.25
+  translation 0.999808 -0.71 1.25
   rotation 0 0 -1 1.57
   children [
     Shape {
       appearance FormedConcrete {
       }
       geometry Box {
-        size 2 0.1 2.5
+        size 1.5 0.1 2.5
       }
     }
   ]
@@ -169,14 +168,14 @@ Solid {
   }
 }
 Solid {
-  translation 1 -4 1.25
+  translation 1.00023 -4.25 1.25
   rotation 0 0 -1 1.57
   children [
     Shape {
       appearance FormedConcrete {
       }
       geometry Box {
-        size 2 0.1 2.5
+        size 1.5 0.1 2.5
       }
     }
   ]
@@ -186,14 +185,14 @@ Solid {
   }
 }
 Solid {
-  translation -1 -4 1.25
+  translation -0.9998 -4.25 1.25
   rotation 0 0 -1 1.57
   children [
     Shape {
       appearance FormedConcrete {
       }
       geometry Box {
-        size 2 0.1 2.5
+        size 1.5 0.1 2.5
       }
     }
   ]
@@ -290,10 +289,6 @@ Solid {
     }
   ]
   name "FireExtinguisherS"
-}
-LandscapePainting {
-  translation -2.09 4.1 1.65
-  rotation 0 0 1 3.14159
 }
 Solid {
   children [
@@ -518,11 +513,11 @@ Solid {
   name "Barrels"
 }
 DoubleFluorescentLamp {
-  translation -1.06 -1.01 2.31
+  translation -1.06 -0.83 2.31
   rotation 0.70710578118615 5.085758426212298e-09 -0.707107781185531 3.14159
 }
 DoubleFluorescentLamp {
-  translation -2.06 1.05 2.31
+  translation -2.06 0.83 2.31
   rotation 0.70710578118615 5.085758426212298e-09 -0.707107781185531 3.14159
   name "double fuorescent lamp(1)"
 }
@@ -549,8 +544,8 @@ Pedestrian {
   shirtColor 1 0.698039 0.0901961
 }
 Robot {
-  translation -3.732983086795558 2.88589915260054 -0.0004787280010467576
-  rotation 5.2926339507840694e-08 -4.1124417569049494e-08 -0.9999999999999978 1.3221264784605318
+  translation 0.158835 1.16962 -0.000478451
+  rotation -4.98952e-08 2.92121e-08 1 -1.5839253071795865
   children [
     Solid {
       translation 0.165 0 0.11
@@ -600,7 +595,7 @@ Robot {
         }
       ]
       endPoint Solid {
-        translation 0.22207748939473623 2.4147350785597155e-15 -0.03470064363087847
+        translation 0.22207748939473623 2.581268532253489e-15 -0.03470064363087847
         rotation 0 -1 0 2.188088954000168
         children [
           DEF fl_wheel Pose {
@@ -639,7 +634,7 @@ Robot {
         }
       ]
       endPoint Solid {
-        translation 0.24598291502531217 2.55351295663786e-15 0.051327185075079496
+        translation 0.24598291502531217 2.7200464103316335e-15 0.051327185075079496
         rotation 0 -1 0 2.909511477576318
         children [
           DEF fr_wheel Pose {
@@ -678,7 +673,7 @@ Robot {
         }
       ]
       endPoint Solid {
-        translation -0.22754484247649615 -2.248201624865942e-15 0.10658908962214111
+        translation -0.22754484247649615 -2.4147350785597155e-15 0.10658908962214111
         rotation 0 -1 0 2.9089435476791023
         children [
           DEF br_wheel Pose {
@@ -879,7 +874,7 @@ Robot {
   controller "<extern>"
 }
 Solid {
-  translation -1.94 3.45 0.5
+  translation -1.94 3.72 0.5
   children [
     Shape {
       appearance PBRAppearance {
@@ -1104,7 +1099,7 @@ Solid {
   name "Assemble line - 1(9)"
 }
 Solid {
-  translation -2.06 1.6 0.5
+  translation -2.06 1.37 0.5
   children [
     Shape {
       appearance PBRAppearance {
@@ -1122,7 +1117,7 @@ Solid {
   name "Office - 2"
 }
 Solid {
-  translation -2.06 3.31 0.5
+  translation -2.06 3.85 0.5
   children [
     Shape {
       appearance PBRAppearance {
@@ -1252,7 +1247,7 @@ Solid {
   name "Machine room - 3"
 }
 Solid {
-  translation 1.1 -1.43 0.5
+  translation 1.1 -1.25 0.5
   children [
     Shape {
       appearance PBRAppearance {
@@ -1327,7 +1322,8 @@ Solid {
   name "Machine room - 3(11)"
 }
 Solid {
-  translation 1.1 -3.56 0.5
+  translation 1.78258 -3.76356 0.5
+  rotation 0 0 1 1.0472
   children [
     Shape {
       appearance PBRAppearance {
@@ -1381,6 +1377,25 @@ Solid {
     }
   ]
   name "Machine room - 3(4)"
+}
+Solid {
+  translation 3.45 -4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(12)"
 }
 Solid {
   translation 4.99 -4.17 0.5
