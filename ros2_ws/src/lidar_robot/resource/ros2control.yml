@@ -1,0 +1,18 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 50
+    switch_timeout: 60.0
+    diffdrive_controller:
+      type: diff_drive_controller/DiffDriveController
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+diffdrive_controller:
+  ros__parameters:
+    left_wheel_names: ["fl_motor", "bl_motor"]
+    right_wheel_names: ["fr_motor", "br_motor"]
+    wheel_separation: 0.26
+    wheel_radius: 0.04
+    use_stamped_vel: false
+    base_frame_id: "base_link"
+    enable_odom_tf: false
+    publish_rate: 50.0

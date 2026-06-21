@@ -1,0 +1,1609 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Rubber.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/FormedConcrete.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/lights/protos/DoubleFluorescentLamp.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/DamascusSteel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/LedStrip.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Pcb.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/SolarCell.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/ReflectiveSurface.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/GlossyPaint.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/geometries/protos/Rectangle.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/obstacles/protos/OilBarrel.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.41287899132166966 0.34786614500376034 -0.8417363504598238 1.907845277084518
+  position 2.29478490992509 14.166456329665923 19.840840396965042
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 10 10
+  floorAppearance Rubber {
+    type "dotted"
+    textureTransform TextureTransform {
+      scale 6 6
+    }
+  }
+  wallHeight 2.5
+}
+Solid {
+  translation -0.17 -2.32 0
+  children [
+    OilBarrel {
+    }
+  ]
+  name "barrel test"
+}
+Solid {
+  translation -3 0 1.25
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 4 0.1 2.5
+      }
+    }
+  ]
+  name "HWallS"
+  boundingObject Box {
+    size 4 0.1 2.5
+  }
+}
+Solid {
+  translation 3 0 1.25
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 4 0.1 2.5
+      }
+    }
+  ]
+  name "HWallMR"
+  boundingObject Box {
+    size 4 0.1 2.5
+  }
+}
+Solid {
+  translation -1.99979 0.78 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 1.5 0.1 2.5
+      }
+    }
+  ]
+  name "UpVWallO"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
+}
+Solid {
+  translation -2.00023 4.25 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 1.5 0.1 2.5
+      }
+    }
+  ]
+  name "DownVWallO"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
+}
+Solid {
+  translation -1.00026 -0.69 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 1.5 0.1 2.5
+      }
+    }
+  ]
+  name "DownVWallS"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
+}
+Solid {
+  translation 0.9998 -0.7 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 1.5 0.1 2.5
+      }
+    }
+  ]
+  name "DownVWallMR"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
+}
+Solid {
+  translation 1.00023 -4.24 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 1.5 0.1 2.5
+      }
+    }
+  ]
+  name "UpVWallMR"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
+}
+Solid {
+  translation -0.9998 -4.25 1.25
+  rotation 0 0 -1 1.57
+  children [
+    Shape {
+      appearance FormedConcrete {
+      }
+      geometry Box {
+        size 1.5 0.1 2.5
+      }
+    }
+  ]
+  name "UpVWallS"
+  boundingObject Box {
+    size 2 0.1 2.5
+  }
+}
+Solid {
+  name "ArmChair1"
+}
+Solid {
+  name "ArmChair2"
+}
+Solid {
+  name "FireExtinguisherAL"
+}
+Solid {
+  name "FireExtinguisherMR"
+}
+Solid {
+  name "FireExtinguisherS"
+}
+Solid {
+  translation 0.28 0 0
+  name "BoxesMR"
+}
+Solid {
+  name "PaletsS"
+}
+Solid {
+  name "Window"
+}
+Solid {
+  translation 0 0 0.28
+  name "Forklift"
+}
+DoubleFluorescentLamp {
+  translation -1.06 -1.01 2.31
+  rotation 0.70710578118615 5.085758426212298e-09 -0.707107781185531 3.14159
+}
+DoubleFluorescentLamp {
+  translation -2.06 1.05 2.31
+  rotation 0.70710578118615 5.085758426212298e-09 -0.707107781185531 3.14159
+  name "double fuorescent lamp(1)"
+}
+DoubleFluorescentLamp {
+  translation 2.53 0.0599992 2.31
+  rotation 0.5773489358556708 -0.5773509358554485 -0.5773509358554485 -2.094395307179586
+  name "double fuorescent lamp(2)"
+}
+DoubleFluorescentLamp {
+  translation 2.53 -0.040001 2.31
+  rotation 0.5773489358556708 0.5773509358554485 -0.5773509358554485 2.0944
+  name "double fuorescent lamp(3)"
+}
+Robot {
+  translation 0.125396 2.31794 -0.000478431
+  rotation -4.98952e-08 2.92121e-08 1 -1.5839253071795865
+  children [
+    Solid {
+      translation 0.165 0 0.11
+      rotation 0 1 0 -0.261795307179586
+      children [
+        Camera {
+          fieldOfView 1.047
+          width 640
+          height 480
+          far 10
+        }
+        Shape {
+          appearance GlossyPaint {
+            baseColor 0 0 0
+          }
+          geometry Box {
+            size 0.03 0.03 0.02
+          }
+        }
+      ]
+      name "Camera"
+    }
+    DEF Robot_Body Pose {
+      translation 0 0 0.05
+      children [
+        Shape {
+          appearance PBRAppearance {
+            baseColor 0.898039 1 0.917647
+            roughness 1
+            metalness 0
+          }
+          geometry Box {
+            size 0.35 0.25 0.06
+          }
+        }
+      ]
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 1166.484378181403
+        axis 0 1 0
+        anchor 0.12 0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "fl_motor"
+        }
+      ]
+      endPoint Solid {
+        translation 0.22207748939473623 2.4147350785597155e-15 -0.03470064363087847
+        rotation 0 -1 0 2.188088954000168
+        children [
+          DEF fl_wheel Pose {
+            translation 0.12 0.13 0.04
+            rotation -0.9351136144125264 0.2505628966821648 -0.2505608966829895 -1.6378453071795862
+            children [
+              Shape {
+                appearance ReflectiveSurface {
+                  metalness 0.6
+                  IBLStrength 5
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "fl_wheel"
+        boundingObject USE fl_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 1492.4885916311653
+        axis 0 1 0
+        anchor 0.12 -0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "fr_motor"
+        }
+      ]
+      endPoint Solid {
+        translation 0.24598291502531217 2.55351295663786e-15 0.051327185075079496
+        rotation 0 -1 0 2.909511477576318
+        children [
+          DEF fr_wheel Pose {
+            translation 0.12 -0.13 0.04
+            rotation -1 0 0 -1.5708053071795867
+            children [
+              Shape {
+                appearance ReflectiveSurface {
+                  metalness 0.6
+                  IBLStrength 5
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "fr_wheel"
+        boundingObject USE fr_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 1492.4891595610625
+        axis 0 1 0
+        anchor -0.12 -0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "br_motor"
+        }
+      ]
+      endPoint Solid {
+        translation -0.22754484247649615 -2.248201624865942e-15 0.10658908962214111
+        rotation 0 -1 0 2.9089435476791023
+        children [
+          DEF br_wheel Pose {
+            translation -0.12 -0.13 0.04
+            rotation -1 0 0 -1.5708053071795867
+            children [
+              Shape {
+                appearance ReflectiveSurface {
+                  metalness 0.6
+                  IBLStrength 5
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "br_wheel"
+        boundingObject USE br_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+    HingeJoint {
+      jointParameters HingeJointParameters {
+        position 1157.8638746152228
+        axis 0 1 0
+        anchor -0.12 0.13 0.04
+      }
+      device [
+        RotationalMotor {
+          name "bl_motor"
+        }
+      ]
+      endPoint Solid {
+        translation -0.18161008590214103 4.996003610813204e-16 -0.07047260889075949
+        rotation 0 0.9999999999999999 0 1.7577780941789005
+        children [
+          DEF br_wheel Pose {
+            translation -0.12 0.13 0.04
+            rotation -1 0 0 -1.5708053071795867
+            children [
+              Shape {
+                appearance ReflectiveSurface {
+                  metalness 0.6
+                  IBLStrength 5
+                }
+                geometry Cylinder {
+                  height 0.03
+                  radius 0.04
+                }
+              }
+            ]
+          }
+        ]
+        name "bl_wheel"
+        boundingObject USE br_wheel
+        physics Physics {
+          mass 0.1
+        }
+      }
+    }
+    Pose {
+      translation 0.12 0.08 0.08
+      children [
+        Shape {
+          appearance DamascusSteel {
+          }
+          geometry Box {
+            size 0.01 0.01 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation 0.12 -0.08 0.08
+      children [
+        Shape {
+          appearance DamascusSteel {
+          }
+          geometry Box {
+            size 0.01 0.01 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.12 -0.08 0.08
+      children [
+        Shape {
+          appearance DamascusSteel {
+          }
+          geometry Box {
+            size 0.01 0.01 0.08
+          }
+        }
+      ]
+    }
+    Pose {
+      translation -0.12 0.08 0.08
+      children [
+        Shape {
+          appearance DamascusSteel {
+          }
+          geometry Box {
+            size 0.01 0.01 0.08
+          }
+        }
+      ]
+    }
+    Solid {
+      translation -0.06 0 0.09
+      rotation 0 0 1 -1.5707953071795862
+      children [
+        Shape {
+          appearance LedStrip {
+          }
+          geometry Box {
+            size 0.1 0.05 0.025
+          }
+        }
+      ]
+      name "battery"
+    }
+    Solid {
+      translation 0.06 0 0.087
+      rotation 0 0 1 1.5708
+      children [
+        Shape {
+          appearance Pcb {
+          }
+          geometry Box {
+            size 0.085 0.056 0.015
+          }
+        }
+      ]
+      name "Raspberry Pi"
+    }
+    Solid {
+      translation 0.01 0 0.085
+      children [
+        InertialUnit {
+          name "inertial_unit"
+        }
+        Shape {
+          appearance SolarCell {
+          }
+          geometry Box {
+            size 0.025 0.025 0.01
+          }
+        }
+      ]
+      name "IMU"
+    }
+    Solid {
+      translation -0.02 0 0.08
+      children [
+        GPS {
+          children [
+            Shape {
+              appearance Pcb {
+              }
+              geometry Box {
+                size 0.02 0.02 0.02
+              }
+            }
+          ]
+        }
+      ]
+      name "Gps"
+    }
+    Solid {
+      translation 0 0 0.12
+      children [
+        Shape {
+          appearance GlossyPaint {
+            baseColor 0.952941 1 0.988235
+          }
+          geometry Box {
+            size 0.3 0.19 0.01
+          }
+        }
+      ]
+      name "1stFloor"
+    }
+    Solid {
+      translation 0 0 0.14
+      children [
+        Lidar {
+          horizontalResolution 360
+          fieldOfView 6.283
+          numberOfLayers 1
+          maxRange 10
+        }
+        Shape {
+          appearance GlossyPaint {
+            baseColor 0.0784314 0.0784314 0.0784314
+            IBLStrength 5
+          }
+          geometry Cylinder {
+            height 0.03
+            radius 0.035
+          }
+        }
+      ]
+      name "LIDAR"
+    }
+  ]
+  boundingObject USE Robot_Body
+  physics Physics {
+    mass 2
+  }
+  controller "<extern>"
+}
+Solid {
+  translation -1.94 4.01 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1"
+}
+Solid {
+  translation -1.94 1.13 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(11)"
+}
+Solid {
+  translation -1.94 4.64 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(2)"
+}
+Solid {
+  translation -0.29 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(3)"
+}
+Solid {
+  translation 1.01 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(4)"
+}
+Solid {
+  translation 2.49 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(5)"
+}
+Solid {
+  translation 3.85 4.99 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(6)"
+}
+Solid {
+  translation 4.99 4.56 0.5
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(1)"
+}
+Solid {
+  translation 4.99 3.57 0.5
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(7)"
+}
+Solid {
+  translation 4.99 2.4 0.5
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(13)"
+}
+Solid {
+  translation 4.99 1.14 0.5
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(14)"
+}
+Solid {
+  translation 3.03 0.06 0.5
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(8)"
+}
+Solid {
+  translation -1.42 0.060004 0.5
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(9)"
+}
+Solid {
+  translation 1.71 0.0600009 0.5
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(10)"
+}
+Solid {
+  translation 4.34 0.0599983 0.5
+  rotation 0 0 -1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_1.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Assemble line - 1(12)"
+}
+Solid {
+  translation -2.06 0.71 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2"
+}
+Solid {
+  translation -2.94 0.06 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(7)"
+}
+Solid {
+  translation -4.16 0.0599962 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(8)"
+}
+Solid {
+  translation -2.06 3.88 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(1)"
+}
+Solid {
+  translation -2.06 4.63 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(2)"
+}
+Solid {
+  translation -2.76 4.98 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(3)"
+}
+Solid {
+  translation -4.59 4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(4)"
+}
+Solid {
+  translation -3.7 4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(12)"
+}
+Solid {
+  translation -4.98 3.55 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(5)"
+}
+Solid {
+  translation -4.98 1.49 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(6)"
+}
+Solid {
+  translation -4.98 0.74 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(9)"
+}
+Solid {
+  translation -4.98 2.58 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(10)"
+}
+Solid {
+  translation -4.98 4.44 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_2.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Office - 2(11)"
+}
+Solid {
+  translation 1.1 -0.46 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3"
+}
+Solid {
+  translation 1.1 -1.18 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(1)"
+}
+Solid {
+  translation 1.27 -0.06 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(9)"
+}
+Solid {
+  translation 2.5 -0.05 0.5
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(10)"
+}
+Solid {
+  translation 3.66 -0.06 0.43
+  rotation 0 0 1 -1.5707953071795862
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(11)"
+}
+Solid {
+  translation 1.1 -4.18 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(2)"
+}
+Solid {
+  translation 2.53 -4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(3)"
+}
+Solid {
+  translation 4.39 -4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(4)"
+}
+Solid {
+  translation 4.99 -4.17 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(5)"
+}
+Solid {
+  translation 4.99 -2.77 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(8)"
+}
+Solid {
+  translation 4.99 -1.33 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_3.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Machine room - 3(7)"
+}
+Solid {
+  translation -1.08 -0.95 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4"
+}
+Solid {
+  translation -1.08 -4.18 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(9)"
+}
+Solid {
+  translation -1.60011 -0.0597646 0.5
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(1)"
+}
+Solid {
+  translation -4.26011 -0.0597891 0.5
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(2)"
+}
+Solid {
+  translation -2.86011 -0.0597769 0.5
+  rotation 0 0 -1 -1.5708053071795867
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(8)"
+}
+Solid {
+  translation -4.99011 -2.22979 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(4)"
+}
+Solid {
+  translation -4.99011 -1.02979 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(3)"
+}
+Solid {
+  translation -4.99011 -4.58979 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(7)"
+}
+Solid {
+  translation -2.27011 -4.98979 0.5
+  rotation 0 0 -1 1.57079
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(5)"
+}
+Solid {
+  translation -3.74011 -4.98979 0.5
+  rotation 0 0 -1 1.57079
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_4.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Storage - 4(6)"
+}
+Solid {
+  translation 1.43254e-06 -4.99 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_5.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Corridor - 5"
+}
+Solid {
+  translation -0.160011 -2 0.5
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_5.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Corridor - 5(5)"
+}
+Solid {
+  translation 0.929986 -0.969996 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_5.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Corridor - 5(1)"
+}
+Solid {
+  translation 0.940003 -4.07 0.5
+  rotation 0 0 1 -3.1415853071795863
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_5.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Corridor - 5(2)"
+}
+Solid {
+  translation -0.949997 -3.8 0.5
+  rotation 0 0 1 7.33682e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_5.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Corridor - 5(3)"
+}
+Solid {
+  translation -0.930014 -1.03 0.5
+  rotation 0 0 1 7.33682e-06
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "../tools/marker_5.png"
+          ]
+        }
+      }
+      geometry Rectangle {
+        size 0.2 0.2
+      }
+    }
+  ]
+  name "Corridor - 5(4)"
+}
